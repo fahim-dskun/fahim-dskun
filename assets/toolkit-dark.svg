@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="432" viewBox="0 0 840 432" role="img" aria-labelledby="tk-title tk-desc">
+  <title id="tk-title">The Toolkit.</title>
+  <desc id="tk-desc">Tools of the trade across programming, data science, analytics tools, operating systems, IT infrastructure, development tools, technical experience and leadership.</desc>
+  <style>
+    .sans { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, 'Liberation Mono', monospace; }
+  </style>
+  <defs>
+    <radialGradient id="tk-glow" cx="85%" cy="10%" r="60%">
+      <stop offset="0%" stop-color="#cdb28b" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#111211" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <rect x="1" y="1" width="838" height="430" rx="14" fill="#111211" stroke="#2d2c28" stroke-width="1" />
+  <rect x="2" y="2" width="836" height="428" rx="13" fill="url(#tk-glow)" />
+
+  <!-- 01 Programming -->
+  <line x1="36" y1="34" x2="402" y2="34" stroke="#2a2925" stroke-width="1" />
+  <line x1="36" y1="34" x2="64" y2="34" stroke="#cdb28b" stroke-width="1.6" />
+  <text x="36" y="64" class="mono" fill="#cdb28b" font-size="12.5" font-weight="600" letter-spacing="1.2">01</text>
+  <text x="64" y="64" class="sans" fill="#eeece7" font-size="17.5" font-weight="600" letter-spacing="-0.2">Programming</text>
+  <g transform="translate(380, 49)" fill="none" stroke="#cdb28b" color="#cdb28b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.88">
+    <polyline points="4 6 8 10 4 14"/><line x1="10" y1="14" x2="15" y2="14"/>
+  </g>
+  <text x="36" y="92" class="sans" fill="#a4a29c" font-size="15">Python, Java, R, SQL</text>
+
+  <!-- 02 Data science -->
+  <line x1="438" y1="34" x2="804" y2="34" stroke="#2a2925" stroke-width="1" />
+  <line x1="438" y1="34" x2="466" y2="34" stroke="#cdb28b" stroke-width="1.6" />
+  <text x="438" y="64" class="mono" fill="#cdb28b" font-size="12.5" font-weight="600" letter-spacing="1.2">02</text>
+  <text x="466" y="64" class="sans" fill="#eeece7" font-size="17.5" font-weight="600" letter-spacing="-0.2">Data science</text>
+  <g transform="translate(782, 49)" fill="none" stroke="#cdb28b" color="#cdb28b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.88">
+    <line x1="3" y1="15" x2="16" y2="15"/><polyline points="4 11 8 7 11 9 15 4"/>
+  </g>
+  <text x="438" y="92" class="sans" fill="#a4a29c" font-size="15">Data analysis, statistics, data visualization</text>
+
+  <!-- 03 Analytics tools -->
+  <line x1="36" y1="130" x2="402" y2="130" stroke="#2a2925" stroke-width="1" />
+  <line x1="36" y1="130" x2="64" y2="130" stroke="#cdb28b" stroke-width="1.6" />
+  <text x="36" y="160" class="mono" fill="#cdb28b" font-size="12.5" font-weight="600" letter-spacing="1.2">03</text>
+  <text x="64" y="160" class="sans" fill="#eeece7" font-size="17.5" font-weight="600" letter-spacing="-0.2">Analytics tools</text>
+  <g transform="translate(380, 145)" fill="none" stroke="#cdb28b" color="#cdb28b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.88">
+    <rect x="3" y="9" width="3" height="6" rx="0.6"/><rect x="8" y="6" width="3" height="9" rx="0.6"/><rect x="13" y="3" width="3" height="12" rx="0.6"/>
+  </g>
+  <text x="36" y="188" class="sans" fill="#a4a29c" font-size="15">Tableau, Excel, JMP</text>
+
+  <!-- 04 Operating systems -->
+  <line x1="438" y1="130" x2="804" y2="130" stroke="#2a2925" stroke-width="1" />
+  <line x1="438" y1="130" x2="466" y2="130" stroke="#cdb28b" stroke-width="1.6" />
+  <text x="438" y="160" class="mono" fill="#cdb28b" font-size="12.5" font-weight="600" letter-spacing="1.2">04</text>
+  <text x="466" y="160" class="sans" fill="#eeece7" font-size="17.5" font-weight="600" letter-spacing="-0.2">Operating systems</text>
+  <g transform="translate(782, 145)" fill="none" stroke="#cdb28b" color="#cdb28b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.88">
+    <rect x="3" y="3.5" width="13" height="9.5" rx="1.5"/><line x1="6.5" y1="15.5" x2="12.5" y2="15.5"/><line x1="9.5" y1="13" x2="9.5" y2="15.5"/>
+  </g>
+  <text x="438" y="188" class="sans" fill="#a4a29c" font-size="15">Windows, macOS, Linux</text>
+
+  <!-- 05 IT infrastructure -->
+  <line x1="36" y1="226" x2="402" y2="226" stroke="#2a2925" stroke-width="1" />
+  <line x1="36" y1="226" x2="64" y2="226" stroke="#cdb28b" stroke-width="1.6" />
+  <text x="36" y="256" class="mono" fill="#cdb28b" font-size="12.5" font-weight="600" letter-spacing="1.2">05</text>
+  <text x="64" y="256" class="sans" fill="#eeece7" font-size="17.5" font-weight="600" letter-spacing="-0.2">IT infrastructure</text>
+  <g transform="translate(380, 241)" fill="none" stroke="#cdb28b" color="#cdb28b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.88">
+    <rect x="3" y="3.5" width="13" height="4.5" rx="1"/><rect x="3" y="10.5" width="13" height="4.5" rx="1"/><circle cx="5.5" cy="5.75" r="0.7" fill="currentColor"/><circle cx="5.5" cy="12.75" r="0.7" fill="currentColor"/>
+  </g>
+  <text x="36" y="284" class="sans" fill="#a4a29c" font-size="15">Azure, Active Directory, Microsoft 365, ITSM</text>
+
+  <!-- 06 Development tools -->
+  <line x1="438" y1="226" x2="804" y2="226" stroke="#2a2925" stroke-width="1" />
+  <line x1="438" y1="226" x2="466" y2="226" stroke="#cdb28b" stroke-width="1.6" />
+  <text x="438" y="256" class="mono" fill="#cdb28b" font-size="12.5" font-weight="600" letter-spacing="1.2">06</text>
+  <text x="466" y="256" class="sans" fill="#eeece7" font-size="17.5" font-weight="600" letter-spacing="-0.2">Development tools</text>
+  <g transform="translate(782, 241)" fill="none" stroke="#cdb28b" color="#cdb28b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.88">
+    <circle cx="5.5" cy="4.5" r="1.8"/><circle cx="5.5" cy="14" r="1.8"/><circle cx="13.5" cy="7.5" r="1.8"/><path d="M5.5 6.3V12.2M5.5 8.5C8.5 8.5 11.7 8.5 13.5 9.3" />
+  </g>
+  <text x="438" y="284" class="sans" fill="#a4a29c" font-size="15">Git, GitHub</text>
+
+  <!-- 07 Technical experience -->
+  <line x1="36" y1="322" x2="402" y2="322" stroke="#2a2925" stroke-width="1" />
+  <line x1="36" y1="322" x2="64" y2="322" stroke="#cdb28b" stroke-width="1.6" />
+  <text x="36" y="352" class="mono" fill="#cdb28b" font-size="12.5" font-weight="600" letter-spacing="1.2">07</text>
+  <text x="64" y="352" class="sans" fill="#eeece7" font-size="17.5" font-weight="600" letter-spacing="-0.2">Technical experience</text>
+  <g transform="translate(380, 337)" fill="none" stroke="#cdb28b" color="#cdb28b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.88">
+    <rect x="5" y="5" width="9" height="9" rx="1.2"/><path d="M7.5 2.5V5M11.5 2.5V5M7.5 14V16.5M11.5 14V16.5M2.5 7.5H5M2.5 11.5H5M14 7.5H16.5M14 11.5H16.5"/>
+  </g>
+  <text x="36" y="380" class="sans" fill="#a4a29c" font-size="15">Hardware, software, networking,</text>
+  <text x="36" y="401" class="sans" fill="#a4a29c" font-size="15">troubleshooting and PC building</text>
+
+  <!-- 08 Leadership -->
+  <line x1="438" y1="322" x2="804" y2="322" stroke="#2a2925" stroke-width="1" />
+  <line x1="438" y1="322" x2="466" y2="322" stroke="#cdb28b" stroke-width="1.6" />
+  <text x="438" y="352" class="mono" fill="#cdb28b" font-size="12.5" font-weight="600" letter-spacing="1.2">08</text>
+  <text x="466" y="352" class="sans" fill="#eeece7" font-size="17.5" font-weight="600" letter-spacing="-0.2">Leadership</text>
+  <g transform="translate(782, 337)" fill="none" stroke="#cdb28b" color="#cdb28b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.88">
+    <circle cx="9.5" cy="5.5" r="2.2"/><path d="M4.5 15c0-2.5 2.2-4 5-4s5 1.5 5 4"/>
+  </g>
+  <text x="438" y="380" class="sans" fill="#a4a29c" font-size="15">Team management, coaching</text>
+  <text x="438" y="401" class="sans" fill="#a4a29c" font-size="15">and communication</text>
+</svg>

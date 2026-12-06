@@ -3,7 +3,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg" />
-      <img src="assets/banner-dark.svg" width="100%" alt="dskun. Built out of curiosity. Fahim Uzzaman. Software, data analytics and interactive digital experiences." />
+      <img src="assets/banner-dark.svg" width="100%" alt="dskun. Built out of curiosity. Fahim Uzzaman. Technology, data and gaming. Creating things worth sharing." />
     </picture>
   </a>
 </p>
@@ -27,6 +27,14 @@ I'm **Fahim Uzzaman**, better known online as **Dskun**. Originally my gaming al
 I'm currently pursuing a **B.S. in Data Science** while exploring software development, data analytics and interactive digital experiences.
 
 My background spans professional esports, technical IT support and development. I enjoy understanding how things work, solving problems and transforming ideas into projects people can use.
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/focus-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/focus-light.svg" />
+    <img src="assets/focus-dark.svg" width="100%" alt="At a glance: Discipline (B.S. in Data Science), Background (Pro Esports and IT, Dota 2 from 2015 to 2022), Currently (Deadlock BD and open source)." />
+  </picture>
+</p>
 
 <br />
 
@@ -63,6 +71,7 @@ Tools of the trade, across programming, data and technical systems.
 <p align="center">
   <strong>@dskuntv</strong> &nbsp;·
   <a href="https://www.twitch.tv/dskuntv">Twitch ↗</a> &nbsp;·
+  <a href="https://www.facebook.com/dskuntv">Facebook ↗</a> &nbsp;·
   <a href="https://discord.gg/umEpkDB">Discord ↗</a>
 </p>
 
@@ -77,18 +86,18 @@ A space for ideas, experiments and what comes next.
 <details>
   <summary><strong>The Workshop</strong> &nbsp;·&nbsp; Experiments and ongoing focus</summary>
   <br />
-  Exploring data science workflows, open source utilities and interactive digital experiences. Everything worth sharing lands on <a href="https://dskun.dev/">dskun.dev</a> or in the pinned repositories below.
+  Exploring data science workflows, open source utilities and interactive digital experiences. Explore more on <a href="https://dskun.dev/projects/">dskun.dev/projects ↗</a> or in the pinned repositories below.
 </details>
 
 <details>
   <summary><strong>Devlog</strong> &nbsp;·&nbsp; Notes from the DSKUN ecosystem</summary>
   <br />
-  <strong>V1.0</strong> &nbsp;·&nbsp; Minimal obsidian, champagne and ivory visual system across <a href="https://dskun.dev/">dskun.dev</a> and this GitHub profile, designed for both light and dark modes.
+  <strong>V1.0</strong> &nbsp;·&nbsp; Minimal obsidian, champagne and ivory visual system with custom project artwork, scroll choreography and refined tactile interface audio across <a href="https://dskun.dev/devlog/">dskun.dev ↗</a> and this GitHub profile, built for both light and dark modes.
 </details>
 
 ---
 
 <p align="center">
   <a href="https://dskun.dev/"><strong>dskun.dev ↗</strong></a><br />
-  <sub>A space for everything I create.</sub>
+  <sub>A space for everything I create. &nbsp;·&nbsp; © 2026 DSKUN</sub>
 </p>

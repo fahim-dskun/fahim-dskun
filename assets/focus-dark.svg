@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="106" viewBox="0 0 840 106" role="img" aria-labelledby="fc-title fc-desc">
+  <title id="fc-title">At a glance. Discipline, background and current focus.</title>
+  <desc id="fc-desc">B.S. in Data Science, Pro Esports and IT background (Dota 2 from 2015 to 2022), and currently building and leading Deadlock esports in Bangladesh.</desc>
+  <style>
+    .sans { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, 'Liberation Mono', monospace; }
+  </style>
+
+  <!-- Card 1: Discipline -->
+  <rect x="1" y="1" width="268" height="104" rx="12" fill="#171816" stroke="#2a2925" stroke-width="1" />
+  <line x1="21" y1="1" x2="49" y2="1" stroke="#cdb28b" stroke-width="1.8" />
+  <text x="21" y="31" class="mono" fill="#cdb28b" font-size="11" font-weight="600" letter-spacing="1.6">DISCIPLINE</text>
+  <text x="21" y="59" class="sans" fill="#eeece7" font-size="17" font-weight="600" letter-spacing="-0.2">B.S. in Data Science</text>
+  <text x="21" y="83" class="sans" fill="#a4a29c" font-size="13.5">Analytics, software &amp; web</text>
+
+  <!-- Card 2: Background -->
+  <rect x="286" y="1" width="268" height="104" rx="12" fill="#171816" stroke="#2a2925" stroke-width="1" />
+  <line x1="306" y1="1" x2="334" y2="1" stroke="#cdb28b" stroke-width="1.8" />
+  <text x="306" y="31" class="mono" fill="#cdb28b" font-size="11" font-weight="600" letter-spacing="1.6">BACKGROUND</text>
+  <text x="306" y="59" class="sans" fill="#eeece7" font-size="17" font-weight="600" letter-spacing="-0.2">Pro Esports &amp; IT</text>
+  <text x="306" y="83" class="sans" fill="#a4a29c" font-size="13.5">Dota 2 (2015 to 2022) · Systems</text>
+
+  <!-- Card 3: Currently -->
+  <rect x="571" y="1" width="268" height="104" rx="12" fill="#171816" stroke="#2a2925" stroke-width="1" />
+  <line x1="591" y1="1" x2="619" y2="1" stroke="#cdb28b" stroke-width="1.8" />
+  <text x="591" y="31" class="mono" fill="#cdb28b" font-size="11" font-weight="600" letter-spacing="1.6">CURRENTLY</text>
+  <text x="591" y="59" class="sans" fill="#eeece7" font-size="17" font-weight="600" letter-spacing="-0.2">Deadlock BD · Building</text>
+  <text x="591" y="83" class="sans" fill="#a4a29c" font-size="13.5">Community &amp; open source</text>
+</svg>

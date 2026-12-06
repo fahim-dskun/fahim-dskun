@@ -42,13 +42,13 @@ My background spans professional esports, technical IT support and development. 
 
 ## The Toolkit.
 
-Tools of the trade, across programming, data and technical systems.
+Tools, technologies and practical experience across development, data and technical systems.
 
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/toolkit-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="assets/toolkit-light.svg" />
-    <img src="assets/toolkit-dark.svg" width="100%" alt="The Toolkit: 01 Programming (Python, Java, R, SQL), 02 Data science (Data analysis, statistics, data visualization), 03 Analytics tools (Tableau, Excel, JMP), 04 Operating systems (Windows, macOS, Linux), 05 IT infrastructure (Azure, Active Directory, Microsoft 365, ITSM), 06 Development tools (Git, GitHub), 07 Technical experience (Hardware, software, networking, troubleshooting and PC building), 08 Leadership (Team management, coaching and communication)." />
+    <img src="assets/toolkit-dark.svg" width="100%" alt="The Toolkit: 01 Programming (Python, Java, R, SQL), 02 Data Science &amp; Analytics (Data Analysis, Statistics, Data Visualization, Tableau, Excel, JMP), 03 Application Development (Project Experience with HTML, CSS, JavaScript, Go, C# and .NET), 04 Development Tools (Git, GitHub, VS Code, Eclipse, Android SDK, ADB), 05 Cloud &amp; Deployment (Cloudflare Workers, Render, DNS, Domain Management, CI/CD), 06 AI-Assisted Development (AI Coding Agents, Local LLMs and Development Workflows), 07 Operating Systems (Windows, macOS, Linux), 08 IT Infrastructure (Azure, Active Directory, Microsoft 365, ITSM), 09 Technical Experience (Hardware, Software, Networking, Troubleshooting and PC Building), 10 Leadership (Team Management, Coaching and Communication)." />
   </picture>
 </p>
 

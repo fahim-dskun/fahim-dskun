@@ -45,7 +45,7 @@
     <polyline points="6 6 2.5 9.5 6 13"/><polyline points="13 6 16.5 9.5 13 13"/><line x1="10.5" y1="5" x2="8.5" y2="14"/>
   </g>
   <text x="42" y="193" class="sans" fill="#a4a29c" font-size="13.8">Project Experience with HTML, CSS,</text>
-  <text x="42" y="213" class="sans" fill="#a4a29c" font-size="13.8">JavaScript, Go, C# and .NET</text>
+  <text x="42" y="213" class="sans" fill="#a4a29c" font-size="13.8">JavaScript, Go, Rust, C# and .NET</text>
 
   <!-- 04 Development Tools -->
   <rect x="430" y="134" width="386" height="98" rx="10" fill="#171816" stroke="#262724" stroke-width="1" />

@@ -1,99 +1,58 @@
-<p align="center">
-  <a href="https://dskun.dev/" title="Visit dskun.dev">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg" />
-      <img src="assets/banner-dark.svg" width="100%" alt="dskun. Built out of curiosity. Fahim Uzzaman. Technology, data and gaming. Creating things worth sharing." />
-    </picture>
-  </a>
-</p>
+<a href="https://dskun.dev/"><img src="assets/dskun.png" width="100%" alt="Dskun. Fahim Uzzaman. Data Science · Open Source · IT Systems · eSports"></a>
 
 <p align="center">
-  <a href="https://dskun.dev/"><strong>dskun.dev ↗</strong></a> &nbsp;·
-  <a href="#behind-the-alias">About</a> &nbsp;·
-  <a href="#the-toolkit">Toolkit</a> &nbsp;·
-  <a href="#beyond-the-code">Esports</a> &nbsp;·
-  <a href="#built-to-be-shared">Projects</a>
+  <a href="https://dskun.dev/"><strong>dskun.dev ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://dskun.dev/workshop/">Workshop</a> &nbsp; · &nbsp;
+  <a href="https://dskun.dev/downloads/">Downloads</a> &nbsp; · &nbsp;
+  <a href="https://dskun.dev/contact/">Contact</a>
 </p>
 
-<br />
+I'm Fahim. **Dskun** was my tag when I played Dota 2 professionally. I kept it when I started writing software.
 
-<sub>01 / ABOUT</sub>
+Most of my projects start with something annoying on my own PC. Why should I need three apps running just to get the lights on my desk to match?
+
+<sub>01 / PROJECTS</sub>
+
+## Selected work.
+
+[**halo-iro**](https://github.com/fahim-dskun/halo-iro)  
+One place to set up RGB lighting on Windows. You can sync your devices or give each one its own effect, then close the window and leave the lights running.
+
+[**ServerPicker+**](https://github.com/fahim-dskun/serverpicker-plus)  
+The server with the lowest ping for me might be the worst one for a friend. We can compare connections and narrow down the regions that work for both of us.
+
+[**CoreRefine**](https://github.com/fahim-dskun/CoreRefine)  
+I'm working on a Windows utility that shows you what a cleanup will remove and lets you review startup changes before you apply them.
+
+[**Duel Masters**](https://duelmasters.dskun.dev/)  
+A fan project you can play in your browser. Try a deck solo or invite a friend for a match.
+
+<sub>02 / ABOUT</sub>
 
 ## Behind the alias.
 
-I'm **Fahim Uzzaman**, better known online as **Dskun**. Originally my gaming alias, Dskun has naturally evolved into my identity as a developer and creator.
+I'm studying Data Science with a minor in Management Information Systems and working in IT support. Between classes and support tickets, I build tools I can use at home and share the source here.
 
-I’m studying data science with a minor in Management Information Systems. My time in professional esports and IT support still shapes what I build.
+<details>
+<summary><strong>My toolkit</strong></summary>
 
-Most of my projects start with something I want to fix on my own PC, from choosing a game server to getting the lights on my desk to match.
+- **Data and analysis** · Python, R, SQL, statistics, data visualization, Tableau, Excel and JMP
+- **Software** · Java, Rust, C# and .NET, Go, HTML, CSS and JavaScript
+- **Development** · Git, GitHub, VS Code, Eclipse, Android SDK, ADB, coding agents and local language models
+- **Deployment** · Cloudflare Workers, Render, DNS, domain management and CI/CD
+- **IT support** · Windows, macOS, Linux, Azure, Active Directory, Microsoft 365 and ITSM
+- **Hands-on work** · Building PCs, troubleshooting hardware, software and networks, coaching and managing teams
 
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/focus-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/focus-light.svg" />
-    <img src="assets/focus-dark.svg" width="100%" alt="At a glance: Discipline (B.S. in Data Science), Background (Pro Esports and IT, Dota 2 from 2015 to 2022), Currently (Deadlock BD and open source)." />
-  </picture>
-</p>
+</details>
 
-<br />
-
-<sub>02 / SKILLS &amp; EXPERIENCE</sub>
-
-## The Toolkit.
-
-Tools, technologies and practical experience across development, data and technical systems.
-
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/toolkit-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/toolkit-light.svg" />
-    <img src="assets/toolkit-dark.svg" width="100%" alt="The Toolkit: 01 Programming (Python, Java, R, SQL), 02 Data Science &amp; Analytics (Data Analysis, Statistics, Data Visualization, Tableau, Excel, JMP), 03 Application Development (Project Experience with HTML, CSS, JavaScript, Go, Rust, C# and .NET), 04 Development Tools (Git, GitHub, VS Code, Eclipse, Android SDK, ADB), 05 Cloud &amp; Deployment (Cloudflare Workers, Render, DNS, Domain Management, CI/CD), 06 AI-Assisted Development (AI Coding Agents, Local LLMs and Development Workflows), 07 Operating Systems (Windows, macOS, Linux), 08 IT Infrastructure (Azure, Active Directory, Microsoft 365, ITSM), 09 Technical Experience (Hardware, Software, Networking, Troubleshooting and PC Building), 10 Leadership (Team Management, Coaching and Communication)." />
-  </picture>
-</p>
-
-<br />
+<br>
 
 <sub>03 / ESPORTS</sub>
 
 ## Beyond the code.
 
-**From competition to creation.**
+From 2015 to 2022, I played Dota 2 for Vintage Gamers, The Council and The Covenant eSports. I competed internationally and was part of a team that ranked first in Bangladesh.
 
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/esports-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/esports-light.svg" />
-    <img src="assets/esports-dark.svg" width="100%" alt="Beyond the code: Professional Dota 2 from 2015 to 2022 with Vintage Gamers, The Council and The Covenant eSports, #1 national team ranking in Bangladesh and international competitive experience. Currently active helping shape and grow the Deadlock esports scene in Bangladesh. Streaming and community as @dskuntv." />
-  </picture>
-</p>
+These days I help grow the Deadlock scene in Bangladesh. I still play in the occasional tournament, too.
 
-<p align="center">
-  <strong>@dskuntv</strong> &nbsp;·
-  <a href="https://www.twitch.tv/dskuntv">Twitch ↗</a> &nbsp;·
-  <a href="https://www.facebook.com/dskuntv">Facebook ↗</a> &nbsp;·
-  <a href="https://discord.gg/umEpkDB">Discord ↗</a>
-</p>
-
-<br />
-
-<sub>04 / PROJECTS</sub>
-
-## Built to be shared.
-
-[**Duel Masters**](https://duelmasters.dskun.dev/) · Play a card match in your browser, solo or with friends.
-
-[**ServerPicker+**](https://github.com/fahim-dskun/serverpicker-plus) · Choose preferred game server regions for yourself or your party.
-
-[**halo-iro**](https://github.com/fahim-dskun/halo-iro) · Sync RGB lighting across supported PC hardware or set each device separately.
-
-[**CoreRefine**](https://github.com/fahim-dskun/CoreRefine) · Review Windows cleanup and startup changes before applying them.
-
-[The Workshop ↗](https://dskun.dev/workshop/) &nbsp;·&nbsp; [Downloads ↗](https://dskun.dev/downloads/)
-
----
-
-<p align="center">
-  <a href="https://dskun.dev/"><strong>dskun.dev ↗</strong></a><br />
-  <sub>A space for everything I create. &nbsp;·&nbsp; © 2026 DSKUN</sub>
-</p>
+**@dskuntv** &nbsp; · &nbsp; [Twitch](https://www.twitch.tv/dskuntv) &nbsp; · &nbsp; [Facebook](https://www.facebook.com/dskuntv) &nbsp; · &nbsp; [Discord](https://discord.gg/umEpkDB)

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="106" viewBox="0 0 390 106" role="img" aria-labelledby="title">
+<title id="title">Selected work.</title>
+<defs>
+<linearGradient id="accent"><stop stop-color="#d0c6ff"/><stop offset=".5" stop-color="#ffffff"/><stop offset="1" stop-color="#d0c6ff"/></linearGradient>
+<linearGradient id="silver" x2=".2" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#aaa9b7"/></linearGradient>
+<linearGradient id="fade"><stop stop-color="#d0c6ff" stop-opacity="0"/><stop offset=".52" stop-color="#eeebff"/><stop offset="1" stop-color="#d0c6ff" stop-opacity=".28"/></linearGradient>
+<radialGradient id="mist"><stop stop-color="#d0c6ff" stop-opacity=".13"/><stop offset="1" stop-color="#d0c6ff" stop-opacity="0"/></radialGradient>
+</defs>
+<style>
+text{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}
+.index{font-family:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace}
+@keyframes turn{to{transform:rotate(360deg)}}
+@keyframes drift{to{transform:translateY(-6px)}}
+@keyframes dim{to{opacity:.42}}
+@keyframes trace{to{stroke-dashoffset:-110}}
+@media (prefers-reduced-motion:no-preference){
+.spin{animation:turn 32s linear infinite}
+.float{animation:drift 4.5s ease-in-out infinite alternate}
+.spark{animation:dim 3s ease-in-out infinite alternate}
+.trace{animation:trace 7s linear infinite}
+
+}
+</style>
+<rect width="100%" height="100%" fill="#08080b"/>
+<g transform="translate(0 0) "><svg width="390" height="106"><g transform="translate(232 52) scale(.46)"><path stroke="url(#fade)" fill="none" opacity="0.11" stroke-width=".8" d="M0 0C150 -145 190 104 288 3S460 30 500 -21"/>
+<path stroke="url(#fade)" fill="none" opacity="0.122" stroke-width=".8" d="M0 3C150 -132 190 101 288 3S460 30 500 -21"/>
+<path stroke="url(#fade)" fill="none" opacity="0.134" stroke-width=".8" d="M0 6C150 -119 190 98 288 3S460 30 500 -21"/>
+<path stroke="url(#fade)" fill="none" opacity="0.14600000000000002" stroke-width=".8" d="M0 9C150 -106 190 95 288 3S460 30 500 -21"/>
+<path stroke="url(#fade)" fill="none" opacity="0.158" stroke-width=".8" d="M0 12C150 -93 190 92 288 3S460 30 500 -21"/>
+<path stroke="url(#fade)" fill="none" opacity="0.16999999999999998" stroke-width=".8" d="M0 15C150 -80 190 89 288 3S460 30 500 -21"/>
+<path stroke="url(#fade)" fill="none" opacity="0.182" stroke-width=".8" d="M0 18C150 -67 190 86 288 3S460 30 500 -21"/>
+<path stroke="url(#fade)" fill="none" opacity="0.194" stroke-width=".8" d="M0 21C150 -54 190 83 288 3S460 30 500 -21"/>
+<path stroke="url(#fade)" fill="none" opacity="0.20600000000000002" stroke-width=".8" d="M0 24C150 -41 190 80 288 3S460 30 500 -21"/>
+<path stroke="url(#fade)" fill="none" opacity="0.218" stroke-width=".8" d="M0 27C150 -28 190 77 288 3S460 30 500 -21"/>
+<path stroke="url(#fade)" fill="none" opacity="0.22999999999999998" stroke-width=".8" d="M0 30C150 -15 190 74 288 3S460 30 500 -21"/>
+<path stroke="url(#fade)" fill="none" opacity="0.242" stroke-width=".8" d="M0 33C150 -2 190 71 288 3S460 30 500 -21"/></g><g transform="translate(338 53) scale(.47)"><ellipse rx="163" ry="128" fill="url(#mist)"/>
+<g fill="none" stroke="url(#accent)" stroke-width=".84"><g class="spin"><ellipse rx="84" ry="16" transform="rotate(0)" opacity="0.19" />
+<ellipse rx="84" ry="16.7" transform="rotate(13)" opacity="0.211" />
+<ellipse rx="84" ry="17.4" transform="rotate(26)" opacity="0.232" />
+<ellipse rx="84" ry="18.1" transform="rotate(39)" opacity="0.253" />
+<ellipse rx="84" ry="18.8" transform="rotate(52)" opacity="0.274" />
+<ellipse rx="84" ry="19.5" transform="rotate(65)" opacity="0.29500000000000004" />
+<ellipse rx="84" ry="20.2" transform="rotate(78)" opacity="0.316" />
+<ellipse rx="84" ry="20.9" transform="rotate(91)" opacity="0.337" />
+<ellipse rx="84" ry="21.6" transform="rotate(104)" opacity="0.358" />
+<ellipse rx="84" ry="22.3" transform="rotate(117)" opacity="0.379" />
+<ellipse rx="84" ry="23" transform="rotate(130)" opacity="0.4" />
+<ellipse rx="84" ry="23.7" transform="rotate(143)" opacity="0.42100000000000004" />
+<ellipse rx="84" ry="24.4" transform="rotate(156)" opacity="0.442" /></g></g>
+<g transform="translate(0 0) scale(1.4)"><path class="spark" fill="#f6f6f9" d="M0 -14Q1 -1 12 0Q1 1 0 14Q-1 1 -12 0Q-1 -1 0 -14Z"/></g></g>
+<text x="21" y="39" font-size="12" fill="#d0c6ff" font-weight="500" letter-spacing="1.65" class="index">01 / PROJECTS</text>
+<text x="21" y="81" font-size="34" fill="#f6f6f9" font-weight="500" letter-spacing="-1.85" >Selected work<tspan fill="#d0c6ff">.</tspan></text></svg></g>
+</svg>

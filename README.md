@@ -1,58 +1,86 @@
 <a href="https://dskun.dev/"><img src="assets/dskun.png" width="100%" alt="Dskun. Fahim Uzzaman. Data Science · Open Source · IT Systems · eSports"></a>
 
 <p align="center">
-  <a href="https://dskun.dev/"><strong>dskun.dev ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://dskun.dev/"><strong>dskun.dev</strong></a> &nbsp; · &nbsp;
   <a href="https://dskun.dev/workshop/">Workshop</a> &nbsp; · &nbsp;
   <a href="https://dskun.dev/downloads/">Downloads</a> &nbsp; · &nbsp;
   <a href="https://dskun.dev/contact/">Contact</a>
 </p>
 
-I'm Fahim. **Dskun** was my tag when I played Dota 2 professionally. I kept it when I started writing software.
+**I'm Fahim.** I used to play Dota 2 professionally under the name **Dskun**. The name stuck when I started writing software.
 
-Most of my projects start with something annoying on my own PC. Why should I need three apps running just to get the lights on my desk to match?
+Most of what I build starts with a question like “Why do I need three apps just to get the lights on my desk to match?” My answer to that one is **halo-iro**.
 
-<sub>01 / PROJECTS</sub>
+<a href="https://dskun.dev/projects/"><picture>
+  <source media="(max-width: 700px)" srcset="assets/profile/work-small.svg">
+  <img width="100%" src="assets/profile/work.svg" alt="01 / Projects. Selected work.">
+</picture></a>
 
-## Selected work.
+<a href="https://github.com/fahim-dskun/halo-iro"><picture>
+  <source media="(max-width: 700px)" srcset="assets/profile/halo-small.svg">
+  <img width="100%" src="assets/profile/halo.svg" alt="halo-iro · Windows. Set individual colors or sync RGB lighting across your PC. View on GitHub.">
+</picture></a>
 
-[**halo-iro**](https://github.com/fahim-dskun/halo-iro)  
-One place to set up RGB lighting on Windows. You can sync your devices or give each one its own effect, then close the window and leave the lights running.
+<a href="https://github.com/fahim-dskun/serverpicker-plus"><picture>
+  <source media="(max-width: 700px)" srcset="assets/profile/server-small.svg">
+  <img width="100%" src="assets/profile/server.svg" alt="ServerPicker+ · Windows and Linux. Compare ping with friends and save preferred server regions. View on GitHub.">
+</picture></a>
 
-[**ServerPicker+**](https://github.com/fahim-dskun/serverpicker-plus)  
-The server with the lowest ping for me might be the worst one for a friend. We can compare connections and narrow down the regions that work for both of us.
+<a href="https://github.com/fahim-dskun/CoreRefine"><picture>
+  <source media="(max-width: 700px)" srcset="assets/profile/core-small.svg">
+  <img width="100%" src="assets/profile/core.svg" alt="CoreRefine · Windows. Review disk usage and startup apps. In development. View on GitHub.">
+</picture></a>
 
-[**CoreRefine**](https://github.com/fahim-dskun/CoreRefine)  
-I'm working on a Windows utility that shows you what a cleanup will remove and lets you review startup changes before you apply them.
+<a href="https://duelmasters.dskun.dev/"><picture>
+  <source media="(max-width: 700px)" srcset="assets/profile/duel-small.svg">
+  <img width="100%" src="assets/profile/duel.svg" alt="Duel Masters. Play a card match in your browser, solo or with friends.">
+</picture></a>
 
-[**Duel Masters**](https://duelmasters.dskun.dev/)  
-A fan project you can play in your browser. Try a deck solo or invite a friend for a match.
+<p align="center">
+  <a href="https://dskun.dev/workshop/"><strong>Browse the Workshop</strong></a> &nbsp; · &nbsp;
+  <a href="https://dskun.dev/downloads/"><strong>Latest releases</strong></a>
+</p>
 
-<sub>02 / ABOUT</sub>
+<a href="https://dskun.dev/about/"><picture>
+  <source media="(max-width: 700px)" srcset="assets/profile/about-small.svg">
+  <img width="100%" src="assets/profile/about.svg" alt="02 / Behind the alias. Studying Data Science with an MIS minor, working in IT support and helping grow Deadlock in Bangladesh.">
+</picture></a>
 
-## Behind the alias.
+### Built for my own PC first.
 
-I'm studying Data Science with a minor in Management Information Systems and working in IT support. Between classes and support tickets, I build tools I can use at home and share the source here.
+I'm studying Data Science with a minor in Management Information Systems while working in IT support. Years of playing competitively made me picky about how things run on my PC. Working in support taught me how differently everyone else sets theirs up.
 
-<details>
-<summary><strong>My toolkit</strong></summary>
+That's why I like hearing about the setups I can't test myself. If a server looks wrong or your lights won't sync, [tell me what you're running](https://dskun.dev/contact/).
 
-- **Data and analysis** · Python, R, SQL, statistics, data visualization, Tableau, Excel and JMP
-- **Software** · Java, Rust, C# and .NET, Go, HTML, CSS and JavaScript
-- **Development** · Git, GitHub, VS Code, Eclipse, Android SDK, ADB, coding agents and local language models
-- **Deployment** · Cloudflare Workers, Render, DNS, domain management and CI/CD
-- **IT support** · Windows, macOS, Linux, Azure, Active Directory, Microsoft 365 and ITSM
-- **Hands-on work** · Building PCs, troubleshooting hardware, software and networks, coaching and managing teams
+<a href="https://dskun.dev/toolkit/"><picture>
+  <source media="(max-width: 700px)" srcset="assets/profile/toolkit-small.svg">
+  <img width="100%" src="assets/profile/toolkit.svg" alt="03 / The Toolkit. Programming · Python, Java, R, SQL. Data Science &amp; Analytics · Analysis, statistics, visualization, Tableau, Excel, JMP. Application Development · HTML, CSS, JavaScript, Go, Rust, C# and .NET. Development Tools · Git, GitHub, VS Code, Eclipse, Android SDK, ADB. Cloud &amp; Deployment · Cloudflare Workers, Render, DNS, domain management, CI/CD. AI-Assisted Development · Coding agents, local LLMs and development workflows. Operating Systems · Windows, macOS, Linux. IT Infrastructure · Azure, Active Directory, Microsoft 365, ITSM. Technical Experience · PC building, networking, hardware and software troubleshooting. Leadership · Team management, coaching and communication.">
+</picture></a>
 
-</details>
+<a href="https://dskun.dev/esports/"><picture>
+  <source media="(max-width: 700px)" srcset="assets/profile/esports-small.svg">
+  <img width="100%" src="assets/profile/esports.svg" alt="04 / Beyond the code. Professional Dota 2 from 2015 to 2022. International competition and a number one team ranking in Bangladesh.">
+</picture></a>
 
-<br>
+I played for **Vintage Gamers**, **The Council** and **The Covenant eSports**. I competed internationally and was part of a team that ranked first in Bangladesh.
 
-<sub>03 / ESPORTS</sub>
+### Still in the game.
 
-## Beyond the code.
+I help grow the **Deadlock** community in Bangladesh and still play in the occasional tournament. If you're looking for my streams, I go by **@dskuntv**.
 
-From 2015 to 2022, I played Dota 2 for Vintage Gamers, The Council and The Covenant eSports. I competed internationally and was part of a team that ranked first in Bangladesh.
+<p align="center">
+  <a href="https://www.twitch.tv/dskuntv">Twitch</a> &nbsp; · &nbsp;
+  <a href="https://www.facebook.com/dskuntv">Facebook</a> &nbsp; · &nbsp;
+  <a href="https://discord.gg/umEpkDB">Discord</a>
+</p>
 
-These days I help grow the Deadlock scene in Bangladesh. I still play in the occasional tournament, too.
+<a href="https://dskun.dev/"><picture>
+  <source media="(max-width: 700px)" srcset="assets/profile/signature-small.svg">
+  <img width="100%" src="assets/profile/signature.svg" alt="Dskun. Built out of curiosity.">
+</picture></a>
 
-**@dskuntv** &nbsp; · &nbsp; [Twitch](https://www.twitch.tv/dskuntv) &nbsp; · &nbsp; [Facebook](https://www.facebook.com/dskuntv) &nbsp; · &nbsp; [Discord](https://discord.gg/umEpkDB)
+<p align="center">
+  <a href="https://www.linkedin.com/in/fahimdskun/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="https://winona.joinhandshake.com/profiles/fahimdskun">Handshake</a> &nbsp; · &nbsp;
+  <a href="https://dskun.dev/contact/"><strong>Get in touch</strong></a>
+</p>

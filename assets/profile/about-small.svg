@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="316" viewBox="0 0 390 316" role="img" aria-labelledby="title">
+<title id="title">Behind the alias. Data Science, IT support and Deadlock.</title>
+<defs>
+<linearGradient id="accent"><stop stop-color="#d0c6ff"/><stop offset=".5" stop-color="#ffffff"/><stop offset="1" stop-color="#d0c6ff"/></linearGradient>
+<linearGradient id="silver" x2=".2" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#aaa9b7"/></linearGradient>
+<linearGradient id="fade"><stop stop-color="#d0c6ff" stop-opacity="0"/><stop offset=".52" stop-color="#eeebff"/><stop offset="1" stop-color="#d0c6ff" stop-opacity=".28"/></linearGradient>
+<radialGradient id="mist"><stop stop-color="#d0c6ff" stop-opacity=".13"/><stop offset="1" stop-color="#d0c6ff" stop-opacity="0"/></radialGradient>
+</defs>
+<style>
+text{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}
+.index{font-family:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace}
+@keyframes turn{to{transform:rotate(360deg)}}
+@keyframes drift{to{transform:translateY(-6px)}}
+@keyframes dim{to{opacity:.42}}
+@keyframes trace{to{stroke-dashoffset:-110}}
+@media (prefers-reduced-motion:no-preference){
+.spin{animation:turn 32s linear infinite}
+.float{animation:drift 4.5s ease-in-out infinite alternate}
+.spark{animation:dim 3s ease-in-out infinite alternate}
+.trace{animation:trace 7s linear infinite}
+
+}
+</style>
+<rect width="100%" height="100%" fill="#08080b"/>
+<g transform="translate(0 0) "><svg width="390" height="106"><g transform="translate(232 52) scale(.46)"><path stroke="url(#fade)" fill="none" opacity="0.11" stroke-width=".8" d="M0 0C150 -145 190 104 288 3S460 30 500 -21"/>
+<path stroke="url(#fade)" fill="none" opacity="0.122" stroke-width=".8" d="M0 3C150 -132 190 101 288 3S460 30 500 -21"/>
+<path stroke="url(#fade)" fill="none" opacity="0.134" stroke-width=".8" d="M0 6C150 -119 190 98 288 3S460 30 500 -21"/>
+<path stroke="url(#fade)" fill="none" opacity="0.14600000000000002" stroke-width=".8" d="M0 9C150 -106 190 95 288 3S460 30 500 -21"/>
+<path stroke="url(#fade)" fill="none" opacity="0.158" stroke-width=".8" d="M0 12C150 -93 190 92 288 3S460 30 500 -21"/>
+<path stroke="url(#fade)" fill="none" opacity="0.16999999999999998" stroke-width=".8" d="M0 15C150 -80 190 89 288 3S460 30 500 -21"/>
+<path stroke="url(#fade)" fill="none" opacity="0.182" stroke-width=".8" d="M0 18C150 -67 190 86 288 3S460 30 500 -21"/>
+<path stroke="url(#fade)" fill="none" opacity="0.194" stroke-width=".8" d="M0 21C150 -54 190 83 288 3S460 30 500 -21"/>
+<path stroke="url(#fade)" fill="none" opacity="0.20600000000000002" stroke-width=".8" d="M0 24C150 -41 190 80 288 3S460 30 500 -21"/>
+<path stroke="url(#fade)" fill="none" opacity="0.218" stroke-width=".8" d="M0 27C150 -28 190 77 288 3S460 30 500 -21"/>
+<path stroke="url(#fade)" fill="none" opacity="0.22999999999999998" stroke-width=".8" d="M0 30C150 -15 190 74 288 3S460 30 500 -21"/>
+<path stroke="url(#fade)" fill="none" opacity="0.242" stroke-width=".8" d="M0 33C150 -2 190 71 288 3S460 30 500 -21"/></g><g transform="translate(338 53) scale(.47)"><ellipse rx="163" ry="128" fill="url(#mist)"/>
+<g fill="none" stroke="url(#accent)" stroke-width=".84"><g class="spin"><ellipse rx="84" ry="12" transform="rotate(-42)" opacity=".28"/>
+<ellipse rx="84" ry="14" transform="rotate(-39)" opacity=".28"/>
+<ellipse rx="84" ry="16" transform="rotate(-36)" opacity=".28"/>
+<ellipse rx="84" ry="18" transform="rotate(-33)" opacity=".28"/>
+<ellipse rx="84" ry="20" transform="rotate(-30)" opacity=".28"/>
+<ellipse rx="84" ry="22" transform="rotate(-27)" opacity=".28"/>
+<ellipse rx="84" ry="24" transform="rotate(-24)" opacity=".28"/>
+<ellipse rx="84" ry="26" transform="rotate(-21)" opacity=".28"/>
+<ellipse rx="84" ry="28" transform="rotate(-18)" opacity=".28"/>
+<ellipse rx="84" ry="30" transform="rotate(-15)" opacity=".28"/>
+<ellipse rx="84" ry="32" transform="rotate(-12)" opacity=".28"/>
+<ellipse rx="84" ry="34" transform="rotate(-9)" opacity=".28"/>
+<ellipse rx="84" ry="36" transform="rotate(-6)" opacity=".28"/></g></g>
+<g transform="translate(-31 -31) "><g fill="white">
+        <path
+          d="M32 1C30 18 24 26 2 32C17 33 26 39 31 57C30 41 25 34 15 31C25 28 31 21 32 1Z"
+        />
+        <path
+          d="M32 63C34 46 40 38 62 32C47 31 38 25 33 7C34 23 39 30 49 33C39 36 33 43 32 63Z"
+        />
+        <path
+          fill="#d2c8ff"
+          d="M32 21Q33 31 41 32Q33 33 32 43Q31 33 23 32Q31 31 32 21Z"
+        />
+      </g></g></g>
+<text x="21" y="39" font-size="12" fill="#d0c6ff" font-weight="500" letter-spacing="1.65" class="index">02 / ABOUT</text>
+<text x="21" y="81" font-size="34" fill="#f6f6f9" font-weight="500" letter-spacing="-1.85" >Behind the alias<tspan fill="#d0c6ff">.</tspan></text></svg></g><g transform="translate(21 106) "><path d="M0 0L348 0" stroke="#29292f" fill="none"/><text x="0" y="39" font-size="12" fill="#d0c6ff" font-weight="500" letter-spacing="1.65" class="index">STUDYING</text><text x="135" y="29" font-size="19" fill="#f6f6f9" font-weight="600" letter-spacing="-0.55" >Data Science</text><text x="135" y="51" font-size="16" fill="#bbbcc8" font-weight="400" letter-spacing="-0.2" >MIS minor</text></g><g transform="translate(21 172) "><path d="M0 0L348 0" stroke="#29292f" fill="none"/><text x="0" y="39" font-size="12" fill="#d0c6ff" font-weight="500" letter-spacing="1.65" class="index">WORKING IN</text><text x="135" y="29" font-size="19" fill="#f6f6f9" font-weight="600" letter-spacing="-0.55" >IT support</text><text x="135" y="51" font-size="16" fill="#bbbcc8" font-weight="400" letter-spacing="-0.2" >Hardware and software</text></g><g transform="translate(21 238) "><path d="M0 0L348 0" stroke="#29292f" fill="none"/><text x="0" y="39" font-size="12" fill="#d0c6ff" font-weight="500" letter-spacing="1.65" class="index">COMMUNITY</text><text x="135" y="29" font-size="19" fill="#f6f6f9" font-weight="600" letter-spacing="-0.55" >Deadlock</text><text x="135" y="51" font-size="16" fill="#bbbcc8" font-weight="400" letter-spacing="-0.2" >Bangladesh</text></g>
+</svg>

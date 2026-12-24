@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="194" viewBox="0 0 390 194" role="img" aria-labelledby="title">
+<title id="title">ServerPicker+ · GAME SERVERS</title>
+<defs>
+<linearGradient id="accent"><stop stop-color="#9accff"/><stop offset=".5" stop-color="#ffffff"/><stop offset="1" stop-color="#9accff"/></linearGradient>
+<linearGradient id="silver" x2=".2" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#aaa9b7"/></linearGradient>
+<linearGradient id="fade"><stop stop-color="#9accff" stop-opacity="0"/><stop offset=".52" stop-color="#eeebff"/><stop offset="1" stop-color="#9accff" stop-opacity=".28"/></linearGradient>
+<radialGradient id="mist"><stop stop-color="#9accff" stop-opacity=".13"/><stop offset="1" stop-color="#9accff" stop-opacity="0"/></radialGradient>
+</defs>
+<style>
+text{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}
+.index{font-family:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace}
+@keyframes turn{to{transform:rotate(360deg)}}
+@keyframes drift{to{transform:translateY(-6px)}}
+@keyframes dim{to{opacity:.42}}
+@keyframes trace{to{stroke-dashoffset:-110}}
+@media (prefers-reduced-motion:no-preference){
+.spin{animation:turn 32s linear infinite}
+.float{animation:drift 4.5s ease-in-out infinite alternate}
+.spark{animation:dim 3s ease-in-out infinite alternate}
+.trace{animation:trace 7s linear infinite}
+
+}
+</style>
+<rect width="100%" height="100%" fill="#08080b"/>
+<g transform="translate(338 58) scale(.39)"><ellipse rx="208" ry="153" fill="url(#mist)"/><g stroke="url(#accent)" fill="none"><circle r="74" opacity=".8"/><g opacity=".36" stroke-width=".9" transform="rotate(-18)"><ellipse ry="74" rx="8"/>
+<ellipse ry="74" rx="26"/>
+<ellipse ry="74" rx="44"/>
+<ellipse ry="74" rx="62"/><ellipse cy="-54" rx="50" ry="11"/>
+<ellipse cy="-36" rx="64" ry="10.3"/>
+<ellipse cy="-18" rx="71" ry="9.6"/>
+<ellipse cy="0" rx="74" ry="8.9"/>
+<ellipse cy="18" rx="71" ry="8.2"/>
+<ellipse cy="36" rx="64" ry="7.5"/>
+<ellipse cy="54" rx="50" ry="6.800000000000001"/></g></g><g transform="translate(0 0) rotate(-18)"><path id="route0" d="M-150 17Q-30 -137 152 -22" pathLength="110" stroke="#9accff" stroke-width="1.1" fill="none" opacity=".48"/><use href="#route0" class="trace" stroke-dasharray="6 104" style="animation-delay:-0s"/><circle cx="-150" cy="17" r="3" fill="#9accff"/><circle cx="152" cy="-22" r="3" fill="#9accff"/></g>
+<g transform="translate(0 0) rotate(2)"><path id="route1" d="M-150 17Q-30 -90 152 -22" pathLength="110" stroke="#9accff" stroke-width="1.1" fill="none" opacity=".48"/><use href="#route1" class="trace" stroke-dasharray="6 104" style="animation-delay:-2.2s"/><circle cx="-150" cy="17" r="3" fill="#9accff"/><circle cx="152" cy="-22" r="3" fill="#9accff"/></g>
+<g transform="translate(0 0) rotate(22)"><path id="route2" d="M-150 17Q-30 -43 152 -22" pathLength="110" stroke="#9accff" stroke-width="1.1" fill="none" opacity=".48"/><use href="#route2" class="trace" stroke-dasharray="6 104" style="animation-delay:-4.4s"/><circle cx="-150" cy="17" r="3" fill="#9accff"/><circle cx="152" cy="-22" r="3" fill="#9accff"/></g><g transform="translate(-50 9) scale(0.65)"><path class="spark" fill="#f6f6f9" d="M0 -14Q1 -1 12 0Q1 1 0 14Q-1 1 -12 0Q-1 -1 0 -14Z"/></g><g transform="translate(53 -38) scale(0.7)"><path class="spark" fill="#f6f6f9" d="M0 -14Q1 -1 12 0Q1 1 0 14Q-1 1 -12 0Q-1 -1 0 -14Z"/></g></g><text x="21" y="29" font-size="12" fill="#9accff" font-weight="500" letter-spacing="1.65" class="index">02   /   WINDOWS + LINUX</text><g transform="translate(21 46) scale(.82)"><g stroke="white" stroke-width="3.5" fill="none" stroke-linecap="round"><rect x="2" y="4" width="39" height="15" rx="4"/><path d="M23 39H6Q2 39 2 35V28Q2 24 6 24H37Q41 24 41 28M10 12h.4M10 32h.4M27 12h6m-4 26h14m-7-7v14"/></g></g><text x="71" y="76" font-size="29" fill="#f6f6f9" font-weight="600" letter-spacing="-1.45" >ServerPicker+</text><text x="21" y="114" font-size="16.5" fill="#cbccd6" font-weight="400" letter-spacing="-0.2" >Compare ping with friends and save the</text><text x="21" y="137" font-size="16.5" fill="#cbccd6" font-weight="400" letter-spacing="-0.2" >regions that work for the whole party.</text><text x="21" y="171" font-size="12" fill="#9accff" font-weight="500" letter-spacing="1.65" class="index">GAME SERVERS</text><g transform="translate(362 165) "><path d="M-6 6L6 -6m-11 0H6V5" stroke="#9accff" fill="none" stroke-width="1.5"/></g>
+</svg>

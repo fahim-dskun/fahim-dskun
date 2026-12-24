@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="1198" viewBox="0 0 390 1198" role="img" aria-labelledby="title">
+<title id="title">The Toolkit. Skills and experience.</title>
+<defs>
+<linearGradient id="accent"><stop stop-color="#d0c6ff"/><stop offset=".5" stop-color="#ffffff"/><stop offset="1" stop-color="#d0c6ff"/></linearGradient>
+<linearGradient id="silver" x2=".2" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#aaa9b7"/></linearGradient>
+<linearGradient id="fade"><stop stop-color="#d0c6ff" stop-opacity="0"/><stop offset=".52" stop-color="#eeebff"/><stop offset="1" stop-color="#d0c6ff" stop-opacity=".28"/></linearGradient>
+<radialGradient id="mist"><stop stop-color="#d0c6ff" stop-opacity=".13"/><stop offset="1" stop-color="#d0c6ff" stop-opacity="0"/></radialGradient>
+</defs>
+<style>
+text{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}
+.index{font-family:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace}
+@keyframes turn{to{transform:rotate(360deg)}}
+@keyframes drift{to{transform:translateY(-6px)}}
+@keyframes dim{to{opacity:.42}}
+@keyframes trace{to{stroke-dashoffset:-110}}
+@media (prefers-reduced-motion:no-preference){
+.spin{animation:turn 32s linear infinite}
+.float{animation:drift 4.5s ease-in-out infinite alternate}
+.spark{animation:dim 3s ease-in-out infinite alternate}
+.trace{animation:trace 7s linear infinite}
+
+}
+</style>
+<rect width="100%" height="100%" fill="#08080b"/>
+<g transform="translate(0 0) "><svg width="390" height="106"><g transform="translate(232 52) scale(.46)"><path stroke="url(#fade)" fill="none" opacity="0.11" stroke-width=".8" d="M0 0C150 -145 190 104 288 3S460 30 500 -21"/>
+<path stroke="url(#fade)" fill="none" opacity="0.122" stroke-width=".8" d="M0 3C150 -132 190 101 288 3S460 30 500 -21"/>
+<path stroke="url(#fade)" fill="none" opacity="0.134" stroke-width=".8" d="M0 6C150 -119 190 98 288 3S460 30 500 -21"/>
+<path stroke="url(#fade)" fill="none" opacity="0.14600000000000002" stroke-width=".8" d="M0 9C150 -106 190 95 288 3S460 30 500 -21"/>
+<path stroke="url(#fade)" fill="none" opacity="0.158" stroke-width=".8" d="M0 12C150 -93 190 92 288 3S460 30 500 -21"/>
+<path stroke="url(#fade)" fill="none" opacity="0.16999999999999998" stroke-width=".8" d="M0 15C150 -80 190 89 288 3S460 30 500 -21"/>
+<path stroke="url(#fade)" fill="none" opacity="0.182" stroke-width=".8" d="M0 18C150 -67 190 86 288 3S460 30 500 -21"/>
+<path stroke="url(#fade)" fill="none" opacity="0.194" stroke-width=".8" d="M0 21C150 -54 190 83 288 3S460 30 500 -21"/>
+<path stroke="url(#fade)" fill="none" opacity="0.20600000000000002" stroke-width=".8" d="M0 24C150 -41 190 80 288 3S460 30 500 -21"/>
+<path stroke="url(#fade)" fill="none" opacity="0.218" stroke-width=".8" d="M0 27C150 -28 190 77 288 3S460 30 500 -21"/>
+<path stroke="url(#fade)" fill="none" opacity="0.22999999999999998" stroke-width=".8" d="M0 30C150 -15 190 74 288 3S460 30 500 -21"/>
+<path stroke="url(#fade)" fill="none" opacity="0.242" stroke-width=".8" d="M0 33C150 -2 190 71 288 3S460 30 500 -21"/></g><g transform="translate(338 53) scale(.47)"><ellipse rx="163" ry="128" fill="url(#mist)"/>
+<g fill="none" stroke="url(#accent)" stroke-width=".84"><g class="spin"><rect x="-52" y="-52" width="104" height="104" rx="13" transform="rotate(0)" opacity=".27"/>
+<rect x="-52" y="-52" width="104" height="104" rx="13" transform="rotate(6)" opacity=".27"/>
+<rect x="-52" y="-52" width="104" height="104" rx="13" transform="rotate(12)" opacity=".27"/>
+<rect x="-52" y="-52" width="104" height="104" rx="13" transform="rotate(18)" opacity=".27"/>
+<rect x="-52" y="-52" width="104" height="104" rx="13" transform="rotate(24)" opacity=".27"/>
+<rect x="-52" y="-52" width="104" height="104" rx="13" transform="rotate(30)" opacity=".27"/>
+<rect x="-52" y="-52" width="104" height="104" rx="13" transform="rotate(36)" opacity=".27"/>
+<rect x="-52" y="-52" width="104" height="104" rx="13" transform="rotate(42)" opacity=".27"/>
+<rect x="-52" y="-52" width="104" height="104" rx="13" transform="rotate(48)" opacity=".27"/>
+<rect x="-52" y="-52" width="104" height="104" rx="13" transform="rotate(54)" opacity=".27"/>
+<rect x="-52" y="-52" width="104" height="104" rx="13" transform="rotate(60)" opacity=".27"/>
+<rect x="-52" y="-52" width="104" height="104" rx="13" transform="rotate(66)" opacity=".27"/>
+<rect x="-52" y="-52" width="104" height="104" rx="13" transform="rotate(72)" opacity=".27"/></g></g>
+<g transform="translate(0 0) scale(1.4)"><path class="spark" fill="#f6f6f9" d="M0 -14Q1 -1 12 0Q1 1 0 14Q-1 1 -12 0Q-1 -1 0 -14Z"/></g></g>
+<text x="21" y="39" font-size="12" fill="#d0c6ff" font-weight="500" letter-spacing="1.65" class="index">03 / SKILLS &amp; EXPERIENCE</text>
+<text x="21" y="81" font-size="34" fill="#f6f6f9" font-weight="500" letter-spacing="-1.85" >The Toolkit<tspan fill="#d0c6ff">.</tspan></text></svg></g><g transform="translate(21 108) "><path d="M0 0L348 0" stroke="#29292f" fill="none"/><path d="M0 0L24 0" stroke="#d0c6ff" fill="none"/><path transform="translate(0 22)" d="M3 5l7 7-7 7m9 0h9" stroke="#d0c6ff" stroke-width="1.55" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="42" y="39" font-size="18" fill="#f6f6f9" font-weight="600" letter-spacing="-0.55" >Programming</text><text x="42" y="65" font-size="16" fill="#bbbcc8" font-weight="400" letter-spacing="-0.2" >Python, Java, R, SQL</text></g>
+<g transform="translate(21 216) "><path d="M0 0L348 0" stroke="#29292f" fill="none"/><path d="M0 0L24 0" stroke="#d0c6ff" fill="none"/><path transform="translate(0 22)" d="M2 4v17h20M5 16l5-6 4 3 7-9m-5 0h5v5" stroke="#d0c6ff" stroke-width="1.55" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="42" y="39" font-size="18" fill="#f6f6f9" font-weight="600" letter-spacing="-0.55" >Data Science &amp; Analytics</text><text x="42" y="65" font-size="16" fill="#bbbcc8" font-weight="400" letter-spacing="-0.2" >Analysis, statistics, visualization,</text><text x="42" y="86" font-size="16" fill="#bbbcc8" font-weight="400" letter-spacing="-0.2" >Tableau, Excel, JMP</text></g>
+<g transform="translate(21 324) "><path d="M0 0L348 0" stroke="#29292f" fill="none"/><path d="M0 0L24 0" stroke="#d0c6ff" fill="none"/><path transform="translate(0 22)" d="M7 6l-6 6 6 6m10-12 6 6-6 6M14 3l-4 18" stroke="#d0c6ff" stroke-width="1.55" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="42" y="39" font-size="18" fill="#f6f6f9" font-weight="600" letter-spacing="-0.55" >Application Development</text><text x="42" y="65" font-size="16" fill="#bbbcc8" font-weight="400" letter-spacing="-0.2" >HTML, CSS, JavaScript, Go,</text><text x="42" y="86" font-size="16" fill="#bbbcc8" font-weight="400" letter-spacing="-0.2" >Rust, C# and .NET</text></g>
+<g transform="translate(21 432) "><path d="M0 0L348 0" stroke="#29292f" fill="none"/><path d="M0 0L24 0" stroke="#d0c6ff" fill="none"/><path transform="translate(0 22)" d="M6 7v10m0-2c0-6 12 0 12-8M6 7a2.5 2.5 0 1 0-.1 0M6 22a2.5 2.5 0 1 0-.1 0M18 7a2.5 2.5 0 1 0-.1 0" stroke="#d0c6ff" stroke-width="1.55" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="42" y="39" font-size="18" fill="#f6f6f9" font-weight="600" letter-spacing="-0.55" >Development Tools</text><text x="42" y="65" font-size="16" fill="#bbbcc8" font-weight="400" letter-spacing="-0.2" >Git, GitHub, VS Code, Eclipse,</text><text x="42" y="86" font-size="16" fill="#bbbcc8" font-weight="400" letter-spacing="-0.2" >Android SDK, ADB</text></g>
+<g transform="translate(21 540) "><path d="M0 0L348 0" stroke="#29292f" fill="none"/><path d="M0 0L24 0" stroke="#d0c6ff" fill="none"/><path transform="translate(0 22)" d="M6 19a5 5 0 0 1-1-10 7 7 0 0 1 14 1 4.5 4.5 0 0 1-1 9M12 22V11m-4 4 4-4 4 4" stroke="#d0c6ff" stroke-width="1.55" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="42" y="39" font-size="18" fill="#f6f6f9" font-weight="600" letter-spacing="-0.55" >Cloud &amp; Deployment</text><text x="42" y="65" font-size="16" fill="#bbbcc8" font-weight="400" letter-spacing="-0.2" >Cloudflare Workers, Render, DNS,</text><text x="42" y="86" font-size="16" fill="#bbbcc8" font-weight="400" letter-spacing="-0.2" >domain management, CI/CD</text></g>
+<g transform="translate(21 648) "><path d="M0 0L348 0" stroke="#29292f" fill="none"/><path d="M0 0L24 0" stroke="#d0c6ff" fill="none"/><path transform="translate(0 22)" d="M10 2Q10 12 1 13Q10 14 10 23Q11 14 20 13Q11 12 10 2ZM19 1v7m-3-3h6" stroke="#d0c6ff" stroke-width="1.55" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="42" y="39" font-size="18" fill="#f6f6f9" font-weight="600" letter-spacing="-0.55" >AI-Assisted Development</text><text x="42" y="65" font-size="16" fill="#bbbcc8" font-weight="400" letter-spacing="-0.2" >Coding agents, local LLMs and</text><text x="42" y="86" font-size="16" fill="#bbbcc8" font-weight="400" letter-spacing="-0.2" >development workflows</text></g>
+<g transform="translate(21 756) "><path d="M0 0L348 0" stroke="#29292f" fill="none"/><path d="M0 0L24 0" stroke="#d0c6ff" fill="none"/><path transform="translate(0 22)" d="M2 4h20v13H2zM12 17v4m-5 0h10" stroke="#d0c6ff" stroke-width="1.55" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="42" y="39" font-size="18" fill="#f6f6f9" font-weight="600" letter-spacing="-0.55" >Operating Systems</text><text x="42" y="65" font-size="16" fill="#bbbcc8" font-weight="400" letter-spacing="-0.2" >Windows, macOS, Linux</text></g>
+<g transform="translate(21 864) "><path d="M0 0L348 0" stroke="#29292f" fill="none"/><path d="M0 0L24 0" stroke="#d0c6ff" fill="none"/><path transform="translate(0 22)" d="M2 3h20v7H2zM2 14h20v7H2zM6 6.5h1m-1 11h1" stroke="#d0c6ff" stroke-width="1.55" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="42" y="39" font-size="18" fill="#f6f6f9" font-weight="600" letter-spacing="-0.55" >IT Infrastructure</text><text x="42" y="65" font-size="16" fill="#bbbcc8" font-weight="400" letter-spacing="-0.2" >Azure, Active Directory,</text><text x="42" y="86" font-size="16" fill="#bbbcc8" font-weight="400" letter-spacing="-0.2" >Microsoft 365, ITSM</text></g>
+<g transform="translate(21 972) "><path d="M0 0L348 0" stroke="#29292f" fill="none"/><path d="M0 0L24 0" stroke="#d0c6ff" fill="none"/><path transform="translate(0 22)" d="M5 5h14v14H5Z M9 9h6v6H9Z M9 2v3m6-3v3m4 4h3m-3 6h3M9 19v3m6-3v3M2 9h3m-3 6h3" stroke="#d0c6ff" stroke-width="1.55" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="42" y="39" font-size="18" fill="#f6f6f9" font-weight="600" letter-spacing="-0.55" >Technical Experience</text><text x="42" y="65" font-size="16" fill="#bbbcc8" font-weight="400" letter-spacing="-0.2" >PC building, networking, hardware</text><text x="42" y="86" font-size="16" fill="#bbbcc8" font-weight="400" letter-spacing="-0.2" >and software troubleshooting</text></g>
+<g transform="translate(21 1080) "><path d="M0 0L348 0" stroke="#29292f" fill="none"/><path d="M0 0L24 0" stroke="#d0c6ff" fill="none"/><path transform="translate(0 22)" d="M9 12a4 4 0 1 0-.01 0M1 21a8 6 0 0 1 16 0m-1-17a4 4 0 0 1 0 8m2 3q5 1 5 6" stroke="#d0c6ff" stroke-width="1.55" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="42" y="39" font-size="18" fill="#f6f6f9" font-weight="600" letter-spacing="-0.55" >Leadership</text><text x="42" y="65" font-size="16" fill="#bbbcc8" font-weight="400" letter-spacing="-0.2" >Team management, coaching</text><text x="42" y="86" font-size="16" fill="#bbbcc8" font-weight="400" letter-spacing="-0.2" >and communication</text></g>
+</svg>

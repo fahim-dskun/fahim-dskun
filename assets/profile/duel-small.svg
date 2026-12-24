@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="194" viewBox="0 0 390 194" role="img" aria-labelledby="title">
+<title id="title">Duel Masters · PLAY ONLINE</title>
+<defs>
+<linearGradient id="accent"><stop stop-color="#f5cf94"/><stop offset=".5" stop-color="#ffffff"/><stop offset="1" stop-color="#f5cf94"/></linearGradient>
+<linearGradient id="silver" x2=".2" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#aaa9b7"/></linearGradient>
+<linearGradient id="fade"><stop stop-color="#f5cf94" stop-opacity="0"/><stop offset=".52" stop-color="#eeebff"/><stop offset="1" stop-color="#f5cf94" stop-opacity=".28"/></linearGradient>
+<radialGradient id="mist"><stop stop-color="#f5cf94" stop-opacity=".13"/><stop offset="1" stop-color="#f5cf94" stop-opacity="0"/></radialGradient>
+</defs>
+<style>
+text{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}
+.index{font-family:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace}
+@keyframes turn{to{transform:rotate(360deg)}}
+@keyframes drift{to{transform:translateY(-6px)}}
+@keyframes dim{to{opacity:.42}}
+@keyframes trace{to{stroke-dashoffset:-110}}
+@media (prefers-reduced-motion:no-preference){
+.spin{animation:turn 32s linear infinite}
+.float{animation:drift 4.5s ease-in-out infinite alternate}
+.spark{animation:dim 3s ease-in-out infinite alternate}
+.trace{animation:trace 7s linear infinite}
+
+}
+</style>
+<rect width="100%" height="100%" fill="#08080b"/>
+<g transform="translate(338 58) scale(.39)"><ellipse rx="208" ry="153" fill="url(#mist)"/><g class="float"><g transform="translate(0 0) rotate(-31 0 114)"><rect x="-48" y="-66" width="96" height="132" rx="5" fill="#100e0c" stroke="#f5cf94" stroke-width="1.4"/><rect x="-43" y="-61" width="86" height="122" rx="3" stroke="#6a5438" fill="none"/></g>
+<g transform="translate(0 0) rotate(31 0 114)"><rect x="-48" y="-66" width="96" height="132" rx="5" fill="#100e0c" stroke="#f5cf94" stroke-width="1.4"/><rect x="-43" y="-61" width="86" height="122" rx="3" stroke="#6a5438" fill="none"/></g>
+<g transform="translate(0 0) rotate(5 0 114)"><rect x="-48" y="-66" width="96" height="132" rx="5" fill="#100e0c" stroke="#f5cf94" stroke-width="1.4"/><rect x="-43" y="-61" width="86" height="122" rx="3" stroke="#6a5438" fill="none"/><g transform="translate(-42 -48) scale(.36)">
+    <!-- A split tail curls into the open space beneath the jaw. -->
+    <g fill="url(#accent)">
+      <path d="M30 104C-1 186 77 249 147 221C73 237 21 177 30 104Z"/>
+      <path d="M99 216C181 242 236 150 178 123C224 162 164 217 99 216Z"/>
+    </g>
+    <g class="dm-dragon" fill="url(#silver)">
+      <path d="M202 150C184 222 82 229 45 164Q60 177 77 176C34 145 40 98 65 68Q58 93 65 110Q77 81 108 80C82 102 76 124 94 148Q81 110 121 91L151 108C87 120 112 199 172 177Q157 192 135 191C165 198 191 175 202 150Z"/>
+      <path d="M120 97C67 98 54 58 31 49Q62 50 85 69Q73 48 39 28C97 37 96 69 144 68Q133 61 128 49L165 77 163 84 200 96 196 112 186 118 186 109 167 112 160 126 157 111 136 105 116 108 130 99ZM134 83L157 88 151 92 143 89ZM183 99L193 100 190 104Z" fill-rule="evenodd"/>
+      <path d="M122 78Q100 62 92 32Q121 62 145 68Z"/>
+      <path d="M130 112Q161 136 191 117L180 133 149 131Z"/>
+    </g>
+    <g fill="url(#accent)">
+      <path d="M49 152Q24 115 51 78Q12 110 49 152ZM66 133Q72 166 106 180Q84 175 73 167Z"/>
+      <path d="M78 37C120 67 114 37 151 35Q136 39 129 48Q113 66 78 37Z"/>
+    </g>
+    <path class="dm-star" fill="#f5dcb2" d="M150 132Q151 151 170 152Q151 153 150 172Q149 153 130 152Q149 151 150 132Z"/>
+    <g class="dm-orbit" fill="none" stroke="url(#accent)" stroke-width="2" stroke-linecap="round">
+      <circle cx="116" cy="136" r="104" stroke-dasharray="93 99 7 285 39 131"/>
+    </g>
+    </g></g><g transform="translate(-104 4) scale(0.9)"><path class="spark" fill="#f5cf94" d="M0 -14Q1 -1 12 0Q1 1 0 14Q-1 1 -12 0Q-1 -1 0 -14Z"/></g><g transform="translate(80 -49) scale(0.76)"><path class="spark" fill="#f5cf94" d="M0 -14Q1 -1 12 0Q1 1 0 14Q-1 1 -12 0Q-1 -1 0 -14Z"/></g></g></g><text x="21" y="29" font-size="12" fill="#f5cf94" font-weight="500" letter-spacing="1.65" class="index">04   /   BROWSER</text><g transform="translate(21 46) scale(.82)"><g transform="translate(-2 -3) scale(.206)">
+    <!-- A split tail curls into the open space beneath the jaw. -->
+    <g fill="url(#accent)">
+      <path d="M30 104C-1 186 77 249 147 221C73 237 21 177 30 104Z"/>
+      <path d="M99 216C181 242 236 150 178 123C224 162 164 217 99 216Z"/>
+    </g>
+    <g class="dm-dragon" fill="url(#silver)">
+      <path d="M202 150C184 222 82 229 45 164Q60 177 77 176C34 145 40 98 65 68Q58 93 65 110Q77 81 108 80C82 102 76 124 94 148Q81 110 121 91L151 108C87 120 112 199 172 177Q157 192 135 191C165 198 191 175 202 150Z"/>
+      <path d="M120 97C67 98 54 58 31 49Q62 50 85 69Q73 48 39 28C97 37 96 69 144 68Q133 61 128 49L165 77 163 84 200 96 196 112 186 118 186 109 167 112 160 126 157 111 136 105 116 108 130 99ZM134 83L157 88 151 92 143 89ZM183 99L193 100 190 104Z" fill-rule="evenodd"/>
+      <path d="M122 78Q100 62 92 32Q121 62 145 68Z"/>
+      <path d="M130 112Q161 136 191 117L180 133 149 131Z"/>
+    </g>
+    <g fill="url(#accent)">
+      <path d="M49 152Q24 115 51 78Q12 110 49 152ZM66 133Q72 166 106 180Q84 175 73 167Z"/>
+      <path d="M78 37C120 67 114 37 151 35Q136 39 129 48Q113 66 78 37Z"/>
+    </g>
+    <path class="dm-star" fill="#f5dcb2" d="M150 132Q151 151 170 152Q151 153 150 172Q149 153 130 152Q149 151 150 132Z"/>
+    <g class="dm-orbit" fill="none" stroke="url(#accent)" stroke-width="2" stroke-linecap="round">
+      <circle cx="116" cy="136" r="104" stroke-dasharray="93 99 7 285 39 131"/>
+    </g>
+    </g></g><text x="71" y="76" font-size="29" fill="#f6f6f9" font-weight="600" letter-spacing="-1.45" >Duel Masters</text><text x="21" y="114" font-size="16.5" fill="#cbccd6" font-weight="400" letter-spacing="-0.2" >Try a deck solo or invite a friend to play</text><text x="21" y="137" font-size="16.5" fill="#cbccd6" font-weight="400" letter-spacing="-0.2" >a match right in your browser.</text><text x="21" y="171" font-size="12" fill="#f5cf94" font-weight="500" letter-spacing="1.65" class="index">PLAY ONLINE</text><g transform="translate(362 165) "><path d="M-6 6L6 -6m-11 0H6V5" stroke="#f5cf94" fill="none" stroke-width="1.5"/></g>
+</svg>

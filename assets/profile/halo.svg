@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="182" viewBox="0 0 880 182" role="img" aria-labelledby="title">
+<title id="title">halo-iro · RGB LIGHTING</title>
+<defs>
+<linearGradient id="accent"><stop stop-color="#f4dec1"/><stop offset=".5" stop-color="#ffffff"/><stop offset="1" stop-color="#f4dec1"/></linearGradient>
+<linearGradient id="silver" x2=".2" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#aaa9b7"/></linearGradient>
+<linearGradient id="fade"><stop stop-color="#f4dec1" stop-opacity="0"/><stop offset=".52" stop-color="#eeebff"/><stop offset="1" stop-color="#f4dec1" stop-opacity=".28"/></linearGradient>
+<radialGradient id="mist"><stop stop-color="#f4dec1" stop-opacity=".13"/><stop offset="1" stop-color="#f4dec1" stop-opacity="0"/></radialGradient>
+</defs>
+<style>
+text{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}
+.index{font-family:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace}
+@keyframes turn{to{transform:rotate(360deg)}}
+@keyframes drift{to{transform:translateY(-6px)}}
+@keyframes dim{to{opacity:.42}}
+@keyframes trace{to{stroke-dashoffset:-110}}
+@media (prefers-reduced-motion:no-preference){
+.spin{animation:turn 32s linear infinite}
+.float{animation:drift 4.5s ease-in-out infinite alternate}
+.spark{animation:dim 3s ease-in-out infinite alternate}
+.trace{animation:trace 7s linear infinite}
+
+}
+</style>
+<rect width="100%" height="100%" fill="#08080b"/>
+<g transform="translate(694 92) "><ellipse rx="208" ry="153" fill="url(#mist)"/><g class="float"><defs><linearGradient id="rgb"><stop stop-color="#b99bff" stop-opacity="0"/><stop offset=".22" stop-color="#9bcaff"/><stop offset=".41" stop-color="#9dffe0"/><stop offset=".63" stop-color="#ffe6a9"/><stop offset=".83" stop-color="#ff98b1"/><stop offset="1" stop-color="#b99bff"/></linearGradient></defs><path d="M-215 56C-144 51 -118 -104 -13 -41S92 64 208 -72" fill="none" stroke="url(#rgb)" stroke-width="1.05" opacity="0.76"/>
+<path d="M-215 54.9C-144 49 -118 -97 -13 -38.4S92 59 208 -68" fill="none" stroke="url(#rgb)" stroke-width="1.05" opacity="0.7458255257914599"/>
+<path d="M-215 53.8C-144 47 -118 -90 -13 -35.8S92 54 208 -64" fill="none" stroke="url(#rgb)" stroke-width="1.05" opacity="0.7050213453059941"/>
+<path d="M-215 52.7C-144 45 -118 -83 -13 -33.2S92 49 208 -60" fill="none" stroke="url(#rgb)" stroke-width="1.05" opacity="0.6424620296897817"/>
+<path d="M-215 51.6C-144 43 -118 -76 -13 -30.6S92 44 208 -56" fill="none" stroke="url(#rgb)" stroke-width="1.05" opacity="0.5653805275409627"/>
+<path d="M-215 50.5C-144 41 -118 -69 -13 -28S92 39 208 -52" fill="none" stroke="url(#rgb)" stroke-width="1.05" opacity="0.4822048794215432"/>
+<path d="M-215 49.4C-144 39 -118 -62 -13 -25.4S92 34 208 -48" fill="none" stroke="url(#rgb)" stroke-width="1.05" opacity="0.40124272006242145"/>
+<path d="M-215 48.3C-144 37 -118 -55 -13 -22.8S92 29 208 -44" fill="none" stroke="url(#rgb)" stroke-width="1.05" opacity="0.3294533307074083"/>
+<path d="M-215 47.2C-144 35 -118 -48 -13 -20.2S92 24 208 -40" fill="none" stroke="url(#rgb)" stroke-width="1.05" opacity="0.27152683785012327"/>
+<path d="M-215 46.1C-144 33 -118 -41 -13 -17.599999999999998S92 19 208 -36" fill="none" stroke="url(#rgb)" stroke-width="1.05" opacity="0.22942825488871685"/>
+<path d="M-215 45C-144 31 -118 -34 -13 -15S92 14 208 -32" fill="none" stroke="url(#rgb)" stroke-width="1.05" opacity="0.20247256634328523"/>
+<path d="M-215 43.9C-144 29 -118 -27 -13 -12.399999999999999S92 9 208 -28" fill="none" stroke="url(#rgb)" stroke-width="1.05" opacity="0.18789379606775067"/>
+<path d="M-215 42.8C-144 27 -118 -20 -13 -9.799999999999997S92 4 208 -24" fill="none" stroke="url(#rgb)" stroke-width="1.05" opacity="0.18177604823300786"/>
+<path d="M-215 41.7C-144 25 -118 -13 -13 -7.199999999999996S92 -1 208 -20" fill="none" stroke="url(#rgb)" stroke-width="1.05" opacity="0.18014626153059765"/>
+<path d="M-215 40.599999999999994C-144 23 -118 -6 -13 -4.600000000000001S92 -6 208 -16" fill="none" stroke="url(#rgb)" stroke-width="1.05" opacity="0.18000003128877198"/>
+<path d="M-215 39.5C-144 21 -118 1 -13 -2S92 -11 208 -12" fill="none" stroke="url(#rgb)" stroke-width="1.05" opacity="0.18004869710498278"/>
+<path d="M-215 38.4C-144 19 -118 8 -13 0.6000000000000014S92 -16 208 -8" fill="none" stroke="url(#rgb)" stroke-width="1.05" opacity="0.18103450384120964"/>
+<path d="M-215 37.3C-144 17 -118 15 -13 3.200000000000003S92 -21 208 -4" fill="none" stroke="url(#rgb)" stroke-width="1.05" opacity="0.18554941444624912"/>
+<path d="M-215 36.2C-144 15 -118 22 -13 5.800000000000004S92 -26 208 0" fill="none" stroke="url(#rgb)" stroke-width="1.05" opacity="0.19739459749842805"/>
+<path d="M-215 35.099999999999994C-144 13 -118 29 -13 8.399999999999999S92 -31 208 4" fill="none" stroke="url(#rgb)" stroke-width="1.05" opacity="0.22061177380476854"/>
+<path d="M-215 34C-144 11 -118 36 -13 11S92 -36 208 8" fill="none" stroke="url(#rgb)" stroke-width="1.05" opacity="0.25838594753652444"/>
+<path d="M-215 32.9C-144 9 -118 43 -13 13.600000000000001S92 -41 208 12" fill="none" stroke="url(#rgb)" stroke-width="1.05" opacity="0.312048064098663"/>
+<path d="M-215 31.799999999999997C-144 7 -118 50 -13 16.200000000000003S92 -46 208 16" fill="none" stroke="url(#rgb)" stroke-width="1.05" opacity="0.3803899932249831"/>
+<path d="M-215 30.7C-144 5 -118 57 -13 18.800000000000004S92 -51 208 20" fill="none" stroke="url(#rgb)" stroke-width="1.05" opacity="0.45944590747135317"/>
+<path d="M-215 29.599999999999998C-144 3 -118 64 -13 21.400000000000006S92 -56 208 24" fill="none" stroke="url(#rgb)" stroke-width="1.05" opacity="0.5428048306769444"/>
+<path d="M-215 28.499999999999996C-144 1 -118 71 -13 24S92 -61 208 28" fill="none" stroke="url(#rgb)" stroke-width="1.05" opacity="0.6224161530923867"/>
+<path d="M-215 27.4C-144 -1 -118 78 -13 26.60000000000001S92 -66 208 32" fill="none" stroke="url(#rgb)" stroke-width="1.05" opacity="0.6897532471503196"/>
+<path d="M-215 26.299999999999997C-144 -3 -118 85 -13 29.200000000000003S92 -71 208 36" fill="none" stroke="url(#rgb)" stroke-width="1.05" opacity="0.7371287951367118"/>
+<path d="M-215 25.199999999999996C-144 -5 -118 92 -13 31.799999999999997S92 -76 208 40" fill="none" stroke="url(#rgb)" stroke-width="1.05" opacity="0.7589230498040858"/><g fill="none" stroke="url(#rgb)" stroke-width="2.5"><circle r="64" stroke-dasharray="350 53" transform="rotate(4)"/><g class="spin"><circle r="70" stroke-dasharray="1 4" stroke-width="1.7"/><circle cx="64" r="4" fill="#f6dec5" stroke="none"/></g></g></g></g><text x="40" y="35" font-size="13" fill="#f4dec1" font-weight="500" letter-spacing="1.65" class="index">01   /   WINDOWS</text><g transform="translate(40 50) "><path d="M39 11a18 18 0 1 0 0 21" stroke="#f4dec1" stroke-width="2.2" fill="none"/><g class="spark"><circle cx="26" cy="20" r="5" fill="#f4dec1"/><circle cx="41" cy="21" r="2" fill="#f4dec1"/></g></g><text x="101" y="86" font-size="37" fill="#f6f6f9" font-weight="400" letter-spacing="2" >halo-iro</text><text x="40" y="125" font-size="18" fill="#cbccd6" font-weight="400" letter-spacing="-0.2" >Run a wave of color through your case fans</text><text x="40" y="148" font-size="18" fill="#cbccd6" font-weight="400" letter-spacing="-0.2" >and keep your keyboard white, all from one app.</text><g transform="translate(848 29) "><path d="M-6 6L6 -6m-11 0H6V5" stroke="#f4dec1" fill="none" stroke-width="1.7"/></g><text x="307" y="35" font-size="12" fill="#f4dec1" font-weight="500" letter-spacing="1.65" class="index">RGB LIGHTING</text>
+</svg>
